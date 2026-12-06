@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/keyboardview.tsx","./src/data/layout.ts","./src/data/palettes.ts","./src/services/audioservice.ts","./src/services/hidservice.ts","./src/utils/effects.ts"],"version":"5.9.3"}
